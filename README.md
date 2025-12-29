@@ -2,7 +2,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=50FA7B&center=true&vCenter=true&width=800&lines=Hi,+I'm+Rayyan+Ahmed+Ansari;ML+Developer+%7C+Computer+Engineering;Building+Backend+%26+AI+Systems;Always+learning+new+Tech..." alt="Typing SVG" />
 
-  <p>
+<p>
     <a href="https://www.linkedin.com/in/dev-rayyan-ahmed">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -13,6 +13,14 @@
     &nbsp;
     <a href="https://www.youtube.com/@azual4670">
       <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    </a>
+    &nbsp;
+    <a href="https://www.kaggle.com/rayyanahmed1624">
+      <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle" />
+    </a>
+    &nbsp;
+    <a href="https://www.hackerrank.com/profile/rayyanahmed1624">
+      <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
     </a>
   </p>
 
