@@ -30,7 +30,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 I am a **Computer Engineering Student** at **NED University (CSE/CIS)**, graduating in 2028.
-- 🔭 I’m currently working on **Reinforcement Learning (RL)** and **Backend-centric AI systems**.
+- 🔭 I’m currently working on **Web Development**, **Reinforcement Learning (RL)** and **Backend-centric AI systems**.
 - 🌱 I’m currently learning **TensorFlow**, **Deep Learning**, and **Advanced Data Analytics**.
 - 🧠 **Fun Fact:** I enjoy building game logic and AI systems from scratch *without* using game engines!
 - 🤝 I’m looking to collaborate on **Machine Learning projects** and **Game AI**.
@@ -59,11 +59,3 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Pygame-D14836?style=for-the-badge&logo=python&logoColor=white" alt="Pygame" />
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer" width="100%"/>
-</div>
