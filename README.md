@@ -64,28 +64,6 @@
 
 ---
 
-<h3 align="center">📊 GitHub Stats</h3>
-
-<div align="center">
-  
-  <a href="https://github.com/Dev-Rayyan-Ahmed">
-    <img src="https://github-readme-stats.vercel.app/api?username=Dev-Rayyan-Ahmed&show_icons=true&theme=dracula&hide_border=true&v=2.0" alt="Rayyan's Stats" />
-  </a>
-  
-  <a href="https://github.com/Dev-Rayyan-Ahmed">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dev-Rayyan-Ahmed&theme=dracula&hide_border=true&v=2.0" alt="Rayyan's Streak" />
-  </a>
-  
-  <br/>
-  
-  <a href="https://github.com/Dev-Rayyan-Ahmed">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Rayyan-Ahmed&layout=compact&theme=dracula&hide_border=true&langs_count=6&v=2.0" alt="Top Languages" />
-  </a>
-
-</div>
-
-<br />
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer" width="100%"/>
 </div>
